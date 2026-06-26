@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+nav{
+    display: flex;
+}
+
+.nav-container {
+ display:flex;
+ justify-content: center;
+ align-items: center;   
+ gap: 40px;
+ flex-grow: 1;
+}
+
+.orderbutton {
+background-color: rgb(0, 255, 255);
+    border-radius:30px; 
+   text-decoration: none;
+   color: rgb(0, 0, 0);
+   padding: 10px 30px;
+   font-size: 20px;
+   font-family: 'Montserrat';
+}
+li{
+    font-size: 20px;
+    font-family: 'Montserrat';
+}
+
+.Main-dog{
+    width:45%;
+}
+.main{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    background-color: rgb(255, 255, 255);
+}
+
+.mine{
+text-decoration:none;
+background-color: rgb(0, 255, 255);
+color:black;
+padding: 10px 30px;
+border-radius: 30px;
+}
+
+.main h1{
+    width:600px ;
+    font-size:60px;
+}
+.main p{
+     width:600px ;
+    font-size:50px;
+}
+.main a{
+    font-size: 25px;
+}
+.uslugi{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    gap:400px;  
+    background-color: rgb(184, 184, 184);
+    border-radius: 100px;
+    margin-top: 100px;
+}
+.long-text{
+    width: 200px;
+}
+.text{
+    width:250px;
+}
+.uslugi h1{
+    font-size:50px;
+}
+.abs{
+    background-color: rgb(132, 0, 255);
+    display: flex;
+    gap: 40px;
+}
+.e{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+ align-items: center;
+}

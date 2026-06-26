@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    gap: 40px;
+    flex-grow: 1;
+}
+
+.orderbutton {
+    background-color: rgb(0, 255, 255);
+    border-radius: 30px; 
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    padding: 10px 30px;
+    font-size: 20px;
+    font-family: 'Montserrat';
+}
+
+li {
+    font-size: 20px;
+    font-family: 'Montserrat';
+}
+
+.Main-dog {
+    width: 45%;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(255, 255, 255);
+    padding: 40px 20px;
+}
+
+.mine {
+    text-decoration: none;
+    background-color: rgb(0, 255, 255);
+    color: black;
+    padding: 10px 30px;
+    border-radius: 30px;
+    display: inline-block;
+}
+
+.main h1 {
+    width: 100%;
+    max-width: 600px;
+    font-size: 60px;
+}
+
+.main p {
+    width: 100%;
+    max-width: 600px;
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+
+.main a {
+    font-size: 25px;
+}
+
+.uslugi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;  
+    background-color: rgb(184, 184, 184);
+    border-radius: 100px;
+    margin-top: 100px;
+    padding: 50px;
+}
+
+.long-text {
+    width: 200px;
+}
+
+.text {
+    width: 250px;
+}
+
+.uslugi h1 {
+    font-size: 50px;
+}
+
+.abs {
+    background-color: rgb(132, 0, 255);
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+}
+
+.e {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+@media (max-width: 1024px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 0;
+    }
+
+    .main {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .Main-dog {
+        width: 70%;
+    }
+
+    .main h1 {
+        font-size: 42px;
+    }
+
+    .main p {
+        font-size: 32px;
+    }
+
+    .uslugi {
+        flex-direction: column;
+        gap: 40px;
+        border-radius: 50px;
+        margin: 50px 20px 0 20px;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .long-text, .text {
+        width: 100%;
+    }
+
+    .uslugi div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .uslugi img {
+        max-width: 80%;
+    }
+
+    .e {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .abs {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .Main-dog {
+        width: 90%;
+    }
+
+    .main h1 {
+        font-size: 32px;
+    }
+
+    .main p {
+        font-size: 24px;
+    }
+
+    .main a, .mine, .orderbutton, li {
+        font-size: 18px;
+    }
+
+    .uslugi h1 {
+        font-size: 32px;
+    }
+}
